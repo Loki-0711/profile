@@ -185,6 +185,50 @@
                 transition: none !important;
             }
         }
+        /* Resume Section */
+.resume-section {
+    grid-column: 1 / -1;
+}
+
+.resume-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.resume-btn,
+.download-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.resume-btn {
+    background: #e2e8f0;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+}
+
+.download-btn {
+    background: transparent;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+}
+
+.resume-btn:hover {
+    background: #ffffff;
+    transform: translateY(-4px);
+}
+
+.download-btn:hover {
+    background: #334155;
+    transform: translateY(-4px);
+}
     </style>
 </head>
 
@@ -237,7 +281,31 @@
                 View GitHub &#8599;
             </a>
         </section>
+        <section class="resume-section">
+    <h2>My Resume</h2>
 
+    <p>
+        Explore my technical skills, education,
+        AI/ML projects, certifications and achievements.
+    </p>
+
+    <div class="resume-buttons">
+
+        <a href="updated_Resume.pdf"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="resume-btn">
+            View Resume ↗
+        </a>
+
+        <a href="updated_Resume.pdf"
+           download="M_S_Lokesh_Resume.pdf"
+           class="download-btn">
+            ↓ Download Resume
+        </a>
+
+    </div>
+</section>
     </main>
 
     <footer>
